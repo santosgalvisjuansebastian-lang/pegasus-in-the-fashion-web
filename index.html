@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pegasus in the Fashion</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <img src="IMAGENES/LOGO.png" alt="Logo Pegasus">
+  <h1>Pegasus in the Fashion</h1>
+</header>
+
+<button id="themeBtn">Modo Claro</button>
+
+<a href="admin.html" class="admin-btn">
+  <button>Administrador</button>
+</a>
+
+<div class="menu-container">
+  <div class="menu-toggle" onclick="toggleMenu()">☰ Categorías</div>
+  <nav id="navMenu">
+    <button onclick="filterProducts('all')">Todos</button>
+    <button onclick="filterProducts('hombres')">Hombres</button>
+    <button onclick="filterProducts('mujeres')">Mujeres</button>
+    <button onclick="filterProducts('accesorios')">Accesorios</button>
+    <button onclick="filterProducts('gorras')">Gorras</button>
+    <button onclick="filterProducts('camisetas')">Camisetas</button>
+    <button onclick="filterProducts('busos')">Busos</button>
+    <button onclick="filterProducts('zapatos')">Zapatos</button>
+    <button onclick="filterProducts('relojes')">Relojes</button>
+  </nav>
+</div>
+
+<input type="text" id="searchBar" placeholder="Buscar productos..." onkeyup="searchProducts()">
+
+<h2 style="text-align:center;">Ofertas Destacadas</h2>
+<div id="promo-products" class="products"></div>
+<div id="products" class="products"></div>
+
+<footer>
+  <p>Síguenos en nuestras redes sociales</p>
+  <div class="social-links">
+    <a href="https://www.instagram.com/pegasus_fashion20?igsh=a3Q4YTZ4dXVxMXJ1" target="_blank"><img src="IMAGENES/instagram.png" alt="Instagram"></a>
+    <a href="https://www.facebook.com/share/19R25PNucD/" target="_blank"><img src="IMAGENES/facebook.png" alt="Facebook"></a>
+    <a href="https://wa.link/jsqc8q" target="_blank"><img src="IMAGENES/whatsapp.png" alt="WhatsApp"></a>
+    <a href="https://www.tiktok.com/@pegasus_fashion20?_t=ZS-90fGroxzgIr&_r=1" target="_blank"><img src="IMAGENES/tiktok.png" alt="TikTok"></a>
+  </div>
+  <p class="copy">&copy; 2025 Pegasus in the Fashion - Todos los derechos reservados</p>
+</footer>
+
+<script type="module" src="catalogo.js"></script>
+<script>
+function toggleMenu() {
+  document.getElementById('navMenu').classList.toggle('show');
+}
+</script>
+</body>
+</html>

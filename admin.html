@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Panel de Administración - Pegasus</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <img src="IMAGENES/LOGO.png" alt="Logo Pegasus">
+  <h1>Panel de Administración</h1>
+</header>
+
+<div id="loginForm">
+  <h2>Ingreso Administrador</h2>
+  <input type="text" id="adminUser" placeholder="Usuario">
+  <input type="password" id="adminPass" placeholder="Contraseña">
+  <button id="loginBtn">Ingresar</button>
+  <p id="loginError" style="color:red;"></p>
+</div>
+
+<div id="adminPanel" style="display:none;">
+  <h2>Gestión de Productos</h2>
+  <button id="logoutBtn">Cerrar sesión</button>
+  <hr>
+  <h3>Agregar Nuevo Producto</h3>
+  <input type="text" id="newName" placeholder="Nombre del producto">
+  <input type="number" id="newPrice" placeholder="Precio">
+  <input type="text" id="newCategory" placeholder="Categoría">
+  <input type="number" id="newStock" placeholder="Stock">
+  <label>Imagen:</label><input type="file" id="newImage">
+  <label>Promoción:</label>
+  <select id="newPromo"><option value="true">Sí</option><option value="false">No</option></select>
+  <button id="addBtn">Agregar Producto</button>
+  <h3>Productos Existentes</h3>
+  <div id="adminProducts"></div>
+</div>
+
+<script type="module" src="admin.js"></script>
+</body>
+</html>
